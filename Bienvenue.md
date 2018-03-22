@@ -1,6 +1,6 @@
 ### Bienvenue dans le cours Cyberculture et Médias, animé par notre professeur M. Pineau :+1: !
 
-**# Introduction** 
+**#Introduction** 
 
 Nous allons rédiger ce cours en collaboration, que nous suivons dans le cadre de notre licence information-communication, en option Mutimédia. Le but est de comprendre comment utiliser Github, et son intérêt pour suivre, partager, et même dans notre cas, collaborer sur un cours universitaire. 
 
