@@ -5,4 +5,4 @@ Sinon il y a un texte brut là essaie d'y entrer et de collaborer : https://gist
 
 Je sais pas si ça va marcher
 
-J'ai trouvé un sur le vocabulaire de Github mais c'est en anglais :https://help.github.com/articles/github-glossary/
+J'ai trouvé un lien sur le vocabulaire de Github mais c'est en anglais :https://help.github.com/articles/github-glossary/
