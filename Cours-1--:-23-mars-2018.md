@@ -5,7 +5,7 @@ Que s'est-il passé sur les réseaux sociaux cette semaine ? Une compagnie a exp
 
 Enjeux des médias sociaux : les données personnelles ont été collectées, appel au boycott de Facebook sur Twitter. La compagnie Cambridge ... a exploité les données de personnes sur Facebook (élection Trump)
 
-pour un community manager il est essentiel d'être à l'affût
+Pour un community manager il est essentiel d'être à l'affût, d'être au taquet en gros.
 
 
 
