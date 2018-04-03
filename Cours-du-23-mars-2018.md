@@ -7,6 +7,15 @@ Enjeux des médias sociaux : les données personnelles ont été collectées, ap
 
 Pour un community manager il est essentiel d'être à l'affût, d'être au taquet en gros.
 
+Cours 6 : Les enjeux des médias sociaux
+
+Concernant l’actualité ; une société américaine qui a exploité les données de 50millions d’utilisateurs de fb de manière autorisé par fb. Elle a récupéré les données pdt la campagne électorale en collectant les infos concernant Trump. 
+-	Question récolte de données perso
+-	Influencer les utilisateurs en fonction de leurs préférences pour les convaincre. Un mvt sur Twitter propose de quitter Fb. 
+On constate avec les médias sociaux la rapidité de l’information. Actuellement une prise d’otage à lieu près de Carcassonne. 
+
+
+
 
 
 
